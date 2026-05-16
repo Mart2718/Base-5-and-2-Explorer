@@ -1,0 +1,6 @@
+{
+  "name": "Base Explorer",
+  "description": "An interactive educational tool for learning base conversion (Decimal to Base 5 and Base 2) using visual base blocks, repeated division, and the 'largest power' approach.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
